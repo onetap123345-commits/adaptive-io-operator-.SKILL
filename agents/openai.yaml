@@ -1,0 +1,3 @@
+display_name: Adaptive I/O Operator
+short_description: Safely learn unknown interfaces and create verified reusable adapters.
+default_prompt: Use this skill to classify the risk of an unfamiliar I/O surface, discover how it works from evidence, and produce a verified adapter or capability card without unsafe actions.
